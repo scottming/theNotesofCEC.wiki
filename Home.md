@@ -4,11 +4,12 @@
 
 ### 课程
 
-- Rachel's English
-- Lisa American English
+- [Rachel's English](http://rachelsenglish.com/)
+- [Lisa American English](http://www.accurateenglish.com/about-us/)
 
 ### 书籍
-- American Accent Training
+
+- [American Accent Training](https://book.douban.com/subject/1755336/)
 
 ### 微信公众号
 
