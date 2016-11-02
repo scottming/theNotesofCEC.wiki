@@ -50,3 +50,6 @@ Rachel 老师的视频比较简单，内容主要包含元音辅音，细致到�
 ## 其他资源
 
 - COCA Top 1000 词频，链接: https://pan.baidu.com/s/1kVlV9Z5 密码: ixax
+
+### 如何协作
+克隆右边的 git 地址，然后采用 Git 推送，关于 Git 和 Markdown，请参考 [文件](http://gofile.me/6ss65/QPNKKo5Jj)。
