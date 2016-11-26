@@ -3,9 +3,8 @@
 ## 课程
 
 ### 语音
-- [Rachel's English](http://rachelsenglish.com/)
+- [Rachel's English](http://rachelsenglish.com/) 官网地址
 - [Lisa American English](http://www.accurateenglish.com/about-us/)
-
 
 Rachel 老师的视频比较简单，内容主要包含元音辅音，细致到口腔每个部位的动作，Lisa 老师略难一些，第 3、4 的语快部分非常值得一看。
 
@@ -18,8 +17,12 @@ Rachel 老师的视频比较简单，内容主要包含元音辅音，细致到�
 - 发音
     - [American Accent Training (豆瓣)](https://book.douban.com/subject/1755336/)
     - [语音学教程 (豆瓣)](https://book.douban.com/subject/5968666/)
+- 词汇
+    - [没有词是一座孤岛 (豆瓣)](https://book.douban.com/subject/26774062/) 适合有一定词汇基础的同学。
 - 语法
     - [英文魔法師之文法俱樂部 (豆瓣)](https://book.douban.com/subject/6432399/)
+- 其他
+    - [《英语词汇教学与研究(全国高等学校外语教师丛书.教学研究系列)》 马广惠, 无【摘要 书评 试读】图书](https://www.amazon.cn/%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87%E6%95%99%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6-%E9%A9%AC%E5%B9%BF%E6%83%A0/dp/B01D2E976S/ref=sr_1_1?ie=UTF8&qid=1480155272&sr=8-1&keywords=%E3%80%8A%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87%E6%95%99%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E3%80%8B%EF%BC%8C%E9%A9%AC%E5%B9%BF%E6%83%A0%EF%BC%8C%E5%A4%96%E8%AF%AD%E6%95%99%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E5%87%BA%E7%89%88%E7%A4%BE)
 
 ## 微信公众号
 
@@ -43,13 +46,34 @@ Rachel 老师的视频比较简单，内容主要包含元音辅音，细致到�
 
 ## 网站
 
-- [soundsofspeech.uiowa.edu](http://soundsofspeech.uiowa.edu/)
-- [A Course in Phonetics: Home](https://corpus.linguistics.berkeley.edu/acip/) 语音学教程的配套网址
+- 发音
+    - [soundsofspeech.uiowa.edu](http://soundsofspeech.uiowa.edu/)
+    - [A Course in Phonetics: Home](https://corpus.linguistics.berkeley.edu/acip/) 语音学教程的配套网址
+- 词汇
+    * [Dictionary, translation, definition | English, Spanish, German... | Reverso](http://dictionary.reverso.net/)
+    * [Dictionary, Encyclopedia and Thesaurus - The Free Dictionary](http://www.thefreedictionary.com/)
+    * [GSL单词列表_百度文库](http://wapwenku.baidu.com/view/6042664cc850ad02de8041ec.html?ssid=0&from=844b&uid=0&pu=usm@0,sz@1320_2001,ta@iphone_1_9.3_3_601&bd_page_type=1&baiduid=A2AF9B68563D933A9502CEE4301D0F48&tj=www_normal_2_0_10_title#1)
+    * [AWL Exercises Homepage](http://www.englishvocabularyexercises.com/AWL/)
+    * [Prof Paul Nation | School of Linguistics and Applied Language Studies | Victoria University of Wellington](http://www.victoria.ac.nz/lals/about/staff/paul-nation)
+    * [Compleat Lexical Tutor](http://www.lextutor.ca/)
+    * [Word frequency: based on 450 million word COCA corpus](http://www.wordfrequency.info/)
+    * [Corpus of Contemporary American English (COCA)](http://corpus.byu.edu/coca/)
+    * [Brown Corpus Manual](http://clu.uni.no/icame/brown/bcm.html)
+    * [[bnc] British National Corpus](http://www.natcorp.ox.ac.uk/)
 
+
+## 论文
+
+- Coady&Huckin 1997
+- Read 2000
+- Schmitt&McCathy 2002
+- Thornbury 2002
+- Nation & Webb，2011
 
 ## 其他资源
 
-- COCA Top 1000 词频，链接: https://pan.baidu.com/s/1kVlV9Z5 密码: ixax
+- [COCA 20k](https://github.com/scottming/theNotesofCEC/tree/scott/scripts/extract_coca_words/file_split)
 
 ### 如何协作
+
 克隆右边的 git 地址，然后采用 Git 推送，关于 Git 和 Markdown，请参考 [文件](http://gofile.me/6ss65/QPNKKo5Jj)。
