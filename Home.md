@@ -1,5 +1,6 @@
 # 认知英语课资源
 
+
 ## 课程
 
 ### 语音
@@ -15,8 +16,11 @@ Rachel 老师的视频比较简单，内容主要包含元音辅音，细致到�
     - [词行天下 (豆瓣)](https://book.douban.com/subject/26394930/)
     - [找对英语学习方法的第一本书 (豆瓣)](https://book.douban.com/subject/11522125/)
 - 发音
-    - [American Accent Training (豆瓣)](https://book.douban.com/subject/1755336/)
-    - [语音学教程 (豆瓣)](https://book.douban.com/subject/5968666/)
+    + [剑桥国际英语语音教程 (豆瓣)](https://book.douban.com/subject/4251170/)
+    + [《英语语音(附光盘)》 屠蓓【摘要 书评 试读】图书](https://www.amazon.cn/%E8%8B%B1%E8%AF%AD%E8%AF%AD%E9%9F%B3-%E5%B1%A0%E8%93%93/dp/B00116E0OY)
+    + [《Mastering the American Accent》 Lisa Mojsin【摘要 书评 试读】图书](https://www.amazon.cn/Mastering-the-American-Accent-Mojsin-Lisa/dp/1438008104/ref=sr_1_2?s=books&ie=UTF8&qid=1481684463&sr=1-2&keywords=Mastering+the+American+Accent)
+    + [American Accent Training (豆瓣)](https://book.douban.com/subject/1755336/)
+    + [语音学教程 (豆瓣)](https://book.douban.com/subject/5968666/)
 - 词汇
     - [没有词是一座孤岛 (豆瓣)](https://book.douban.com/subject/26774062/) 适合有一定词汇基础的同学。
 - 语法
@@ -24,12 +28,15 @@ Rachel 老师的视频比较简单，内容主要包含元音辅音，细致到�
 - 其他
     - [《英语词汇教学与研究(全国高等学校外语教师丛书.教学研究系列)》 马广惠, 无【摘要 书评 试读】图书](https://www.amazon.cn/%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87%E6%95%99%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6-%E9%A9%AC%E5%B9%BF%E6%83%A0/dp/B01D2E976S/ref=sr_1_1?ie=UTF8&qid=1480155272&sr=8-1&keywords=%E3%80%8A%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87%E6%95%99%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E3%80%8B%EF%BC%8C%E9%A9%AC%E5%B9%BF%E6%83%A0%EF%BC%8C%E5%A4%96%E8%AF%AD%E6%95%99%E5%AD%A6%E4%B8%8E%E7%A0%94%E7%A9%B6%E5%87%BA%E7%89%88%E7%A4%BE)
 
+
 ## 微信公众号
 
 - 微软小英
     主讲语音练习
 - 天涯英语
     每日一句美音，详细的语音讲解。
+- 英语学习笔记，Eric
+
 
 ## APP
 
@@ -43,6 +50,7 @@ Rachel 老师的视频比较简单，内容主要包含元音辅音，细致到�
     - [朗易思听](https://appsto.re/cn/SyzRG.i)
 - 词典
     - [欧路英语词典](https://appsto.re/cn/wfVDx.i)
+
 
 ## 网站
 
